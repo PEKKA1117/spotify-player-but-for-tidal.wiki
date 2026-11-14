@@ -13,5 +13,5 @@
 - [設定](Configuration-zh-TW)
 - [播放曲目](Playback-zh-TW)
 - [登入](Login-zh-TW)
-- [常駐程式 (daemon) 與用戶端](Daemon-zh-TW)
+- [常駐程式 (daemon) 與客戶端](Daemon-zh-TW)
 - [桌面控制與多媒體鍵 (MPRIS)](MPRIS-zh-TW)
